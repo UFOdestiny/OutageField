@@ -1,0 +1,8 @@
+# OutageField (Section 4): S, ten weather years, NWS warnings, no historical replay, and the first-passage head
+# trained jointly by the censored first-passage likelihood (Eq. 6) on the 7-threshold ladder with weight 1
+# (Table 4, Appendix B.3). Evaluate with configs/eval/10y-passage.yaml (event probability from the first-passage
+# head) and scripts/evaluate_risk_field.py (all lead-threshold cells).
+extends: selection/fp-w1.yaml
+model:
+  passage_thresholds: [10, 50, 100, 300, 800, 2000, 5000]
+output_dir: runs/final

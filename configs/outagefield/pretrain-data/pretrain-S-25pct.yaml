@@ -1,0 +1,12 @@
+# Pretraining data (Appendix D.3): historical pretraining of S on the histories of a nested random 25% of the
+# counties with pretraining windows, with the update count and global batch of the full S pretraining (29,652
+# updates of 8,192 windows).
+extends: ../pretrain-S.yaml
+pretraining:
+  series_fraction: 0.25
+training:
+  schedule_from_seconds: false
+  schedule_updates: 29652
+  max_updates: 29652
+  max_seconds: 1000000
+output_dir: runs/pretrain-data/pretrain-S-25pct

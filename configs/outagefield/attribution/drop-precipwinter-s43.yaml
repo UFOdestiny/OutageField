@@ -1,0 +1,4 @@
+# Training seed 43 of the drop-precipwinter attribution run (Appendix C.6).
+extends: drop-precipwinter.yaml
+training: {seed: 43}
+output_dir: runs/attribution/drop-precipwinter-s43

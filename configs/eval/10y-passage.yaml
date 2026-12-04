@@ -1,0 +1,5 @@
+# Evaluation of first-passage models adapted on ten weather years (OutageField and its variants): the window
+# event probability is the first-passage risk 1 - exp(-Lambda_800(horizon)) of Eq. 4 instead of the endpoint head.
+extends: 10y.yaml
+evaluation:
+  event_source: passage

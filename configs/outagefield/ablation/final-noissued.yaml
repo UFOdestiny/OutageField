@@ -1,0 +1,5 @@
+# Table 2, "w/o issued forecasts": issued weather (values and availability masks) zeroed in training and
+# evaluation, and no NWS warnings.
+extends: ../final.yaml
+model: {drop_weather: true, warnings: null}
+output_dir: runs/ablation/final-noissued

@@ -1,0 +1,29 @@
+# Private code, notes and paper (not part of the release)
+/analysis/
+/baseline/
+/visualization/
+/docs/
+/notes/
+/latex/
+/backup/
+/release/
+/ccfa-workfiles/
+
+# Data, model weights and generated outputs (including symlinks)
+/datasets/
+/models/
+/runs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Local configuration and tools
+.env
+.venv*/
+.cache/
+.agents/
+.claude/
+.vscode/
+*.ses

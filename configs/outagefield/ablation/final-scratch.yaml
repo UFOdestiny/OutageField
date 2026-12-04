@@ -1,0 +1,5 @@
+# Table 2, "w/o historical pretraining": OutageField from random initialization.
+extends: ../final.yaml
+training:
+  init_checkpoint: null
+output_dir: runs/ablation/final-scratch

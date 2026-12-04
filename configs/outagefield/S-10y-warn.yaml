@@ -1,0 +1,7 @@
+# OutageField-base: S, ten weather years, NWS warnings, one historical batch every third update and no
+# first-passage loss (Tables 7-10; backbone of the head-level controls in Appendix D.5 and of the label budgets in
+# Appendix D.3). final-nofp.yaml and final.yaml build on it.
+extends: S-10y.yaml
+model:
+  warnings: datasets/processed/nws-warnings/packed
+output_dir: runs/S-10y-warn

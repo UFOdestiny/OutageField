@@ -1,0 +1,5 @@
+# Retrained attribution (Section 6, Appendix C.6): the OutageField recipe with wind gusts alone withheld
+# (values and availability masks zeroed) in training and evaluation.
+extends: ../final.yaml
+model: {drop_weather_features: [wind_gust_ms]}
+output_dir: runs/attribution/drop-gust

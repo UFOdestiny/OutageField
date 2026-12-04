@@ -1,0 +1,6 @@
+# Selection candidate (Appendix B.3): first-passage head on thresholds 100/800/5,000 with loss weight 0.5; the
+# endpoint head is kept. Scored on the full 2024 temporal development set by scripts/select_by_development.py.
+extends: ../final-nofp.yaml
+model:
+  passage_head: true
+output_dir: runs/selection/fp-w0.5

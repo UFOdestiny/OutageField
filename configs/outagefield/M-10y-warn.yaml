@@ -1,0 +1,5 @@
+# M backbone, ten weather years, NWS warnings (Appendix D.3; the M backbone of the head-level controls, Appendix D.5).
+extends: M-10y.yaml
+model:
+  warnings: datasets/processed/nws-warnings/packed
+output_dir: runs/M-10y-warn

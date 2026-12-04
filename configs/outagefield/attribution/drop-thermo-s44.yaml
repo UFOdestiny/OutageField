@@ -1,0 +1,4 @@
+# Training seed 44 of the drop-thermo attribution run (Appendix C.6).
+extends: drop-thermo.yaml
+training: {seed: 44}
+output_dir: runs/attribution/drop-thermo-s44

@@ -1,0 +1,5 @@
+# Selection candidate (Appendix B.3): thresholds 100/800/5,000, first-passage loss weight 1.
+extends: fp-w0.5.yaml
+model:
+  loss_weights: {passage: 1.0}
+output_dir: runs/selection/fp-w1

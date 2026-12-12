@@ -1,0 +1,7 @@
+# Table 2, "w/o count anchor": quantile and point heads predict log counts from zero instead of log(1 + y0);
+# initialized from the no-anchor historical pretraining (ablation/pretrain-S-noanchor.yaml).
+extends: ../final.yaml
+model: {anchor: false}
+training:
+  init_checkpoint: runs/ablation/pretrain-S-noanchor/best.pt
+output_dir: runs/ablation/final-noanchor

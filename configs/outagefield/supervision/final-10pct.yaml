@@ -1,0 +1,6 @@
+# Label budget for the supervision comparison (Appendix D.6): OutageField on the nested 10% subset of the
+# ten-weather-year adaptation pool (train-target10pct.parquet, scripts/build_label_budgets.py), same initialization and
+# update budget.
+extends: ../final.yaml
+training: {fewshot_fraction: 0.1}
+output_dir: runs/supervision/final-10pct

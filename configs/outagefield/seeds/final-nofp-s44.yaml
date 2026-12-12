@@ -1,0 +1,4 @@
+# Training seed 44 of OutageField without first-passage supervision (Appendix C.3).
+extends: ../final-nofp.yaml
+training: {seed: 44}
+output_dir: runs/seeds/final-nofp-s44

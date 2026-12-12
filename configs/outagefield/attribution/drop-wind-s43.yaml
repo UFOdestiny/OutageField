@@ -1,0 +1,4 @@
+# Training seed 43 of the drop-wind attribution run (Appendix C.6).
+extends: drop-wind.yaml
+training: {seed: 43}
+output_dir: runs/attribution/drop-wind-s43

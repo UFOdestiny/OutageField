@@ -1,0 +1,4 @@
+# Evaluation of first-passage models on the 2023 backtest test year: window events from the first-passage head.
+extends: bt23.yaml
+evaluation:
+  event_source: passage

@@ -1,0 +1,5 @@
+# Retrained attribution (Section 6, Appendix C.6): the OutageField recipe with temperature and humidity
+# withheld (values and availability masks zeroed) in training and evaluation.
+extends: ../final.yaml
+model: {drop_weather_features: [temperature_2m_c, relative_humidity_2m_pct]}
+output_dir: runs/attribution/drop-thermo

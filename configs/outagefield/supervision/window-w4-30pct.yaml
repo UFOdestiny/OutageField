@@ -1,0 +1,4 @@
+# Direct-supervision control (window-w4) on the nested 30% label budget (train-target30pct.parquet).
+extends: window-w4.yaml
+training: {fewshot_fraction: 0.3}
+output_dir: runs/supervision/window-w4-30pct

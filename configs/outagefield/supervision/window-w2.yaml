@@ -1,0 +1,10 @@
+# Direct-supervision control of the first-passage likelihood (Appendix D.6): the first-passage head of OutageField (same
+# 7-threshold ladder, parameterization and recipe) trained with per-cell Bernoulli losses on the window labels at the
+# seven leads instead of Eq. 6 (model.passage_supervision = window), loss weight 2. Weights 2/4/8 are compared on the
+# full 2024 temporal development set by the rule of Appendix B.3 (the window loss is about 1/8 of the likelihood in
+# scale).
+extends: ../final.yaml
+model:
+  passage_supervision: window
+  loss_weights: {passage: 2.0}
+output_dir: runs/supervision/window-w2

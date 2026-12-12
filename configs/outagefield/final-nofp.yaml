@@ -1,0 +1,7 @@
+# OutageField without first-passage supervision (Table 1/2 row "without first-passage supervision"): the base
+# recipe of S-10y-warn without historical replay during adaptation; its endpoint head gives the event probability
+# (evaluate with configs/eval/10y.yaml). Reference of the configuration-selection rule (Appendix B.3).
+extends: S-10y-warn.yaml
+training:
+  mix_history_every: 0
+output_dir: runs/final-nofp

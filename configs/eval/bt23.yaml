@@ -1,0 +1,9 @@
+# Evaluation on the 2023 backtest test year (Appendix D.8; manifests from scripts/build_backtest_manifests.py).
+extends: 10y.yaml
+foundation:
+  manifest_dir: datasets/manifests/backtest-2023
+  adaptation_end: "2022-07-01"
+  validation_start: "2022-07-01"
+  validation_end: "2023-01-01"
+  test_start: "2023-01-01"
+  test_end: "2024-01-01"

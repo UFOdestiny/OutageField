@@ -1,0 +1,4 @@
+# Training seed 43 of the direct-supervision control (window-w4): same initialization, data and update budget.
+extends: window-w4.yaml
+training: {seed: 43}
+output_dir: runs/supervision/window-w4-s43

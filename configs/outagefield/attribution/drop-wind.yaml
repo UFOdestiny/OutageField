@@ -1,0 +1,5 @@
+# Retrained attribution (Section 6, Appendix C.6): the OutageField recipe with the wind family (gusts and both
+# 10-m wind components) withheld (values and availability masks zeroed) in training and evaluation.
+extends: ../final.yaml
+model: {drop_weather_features: [wind_gust_ms, wind_u_10m_ms, wind_v_10m_ms]}
+output_dir: runs/attribution/drop-wind

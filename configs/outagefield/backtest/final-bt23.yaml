@@ -1,0 +1,12 @@
+# 2023 temporal backtest (Appendix D.8, Table 16): the OutageField recipe adapted on windows through June 2022,
+# checkpoints selected on July-December 2022, scored on 2023 (manifests from scripts/build_backtest_manifests.py; the
+# 2014-2021 pretraining pool is unchanged, so no 2022-2023 outage data reach the backbone).
+extends: ../final.yaml
+foundation:
+  manifest_dir: datasets/manifests/backtest-2023
+  adaptation_end: "2022-07-01"
+  validation_start: "2022-07-01"
+  validation_end: "2023-01-01"
+  test_start: "2023-01-01"
+  test_end: "2024-01-01"
+output_dir: runs/backtest/final-bt23

@@ -1,0 +1,4 @@
+# Training seed 43 of OutageField (Appendix C.3): same pretrained initialization, data and update budget.
+extends: ../final.yaml
+training: {seed: 43}
+output_dir: runs/seeds/final-s43

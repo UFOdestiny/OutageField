@@ -1,0 +1,5 @@
+# Pretraining data (Appendix D.3): the OutageField recipe adapted from S pretrained on 25% of the county histories.
+extends: ../final.yaml
+training:
+  init_checkpoint: runs/pretrain-data/pretrain-S-25pct/best.pt
+output_dir: runs/pretrain-data/final-25pct

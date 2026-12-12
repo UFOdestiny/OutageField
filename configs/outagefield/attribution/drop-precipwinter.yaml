@@ -1,0 +1,6 @@
+# Retrained attribution (Section 6, Appendix C.6): the OutageField recipe with the precipitation and winter
+# family (precipitation rate, categorical snow and freezing rain, snow depth) withheld (values and
+# availability masks zeroed) in training and evaluation.
+extends: ../final.yaml
+model: {drop_weather_features: [precipitation_rate_mmh, categorical_snow, categorical_freezing_rain, snow_depth_m]}
+output_dir: runs/attribution/drop-precipwinter
